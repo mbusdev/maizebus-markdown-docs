@@ -79,15 +79,6 @@ Closes #XX
   - [ ] Android Emulator
   - [ ] Physical device
 
-**Backend:**
-- [ ] TypeScript compilation & linting passed
-- [ ] Unit / integration tests passed
-- [ ] Tested API endpoints
-
-**Integration:**
-- [ ] Flutter app successfully calls updated backend endpoints
-- [ ] End-to-end flow tested (e.g., bus arrival → notification)
-
 ## Screenshots / Demo (if UI or notification change)
 <!-- Drag & drop images or screen recordings here -->
 
@@ -96,6 +87,5 @@ Closes #XX
 - [ ] PR title follows `[type](scope): short description`
 - [ ] PR target branch is not `main` and is our current working update branch (e.g. `maizebus2.1`)
 - [ ] No `print()` / `debugPrint()` / `console.log()` left in production code
-- [ ] Code follows project style (Dart + ESLint/Prettier for TS)
 - [ ] Secrets / keys not committed
 ```

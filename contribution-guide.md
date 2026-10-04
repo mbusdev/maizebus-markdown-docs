@@ -64,13 +64,8 @@ This commit is good because it explains **what** added or changed, and more impo
 ## Related Issues
 Closes #XX
 
-## Changes Made
-- Flutter:
-  - ...
-- Backend (TypeScript):
-  - ...
-- Firebase / Shared:
-  - ...
+## Does your code rely on another PR 
+(attach PR number here)
 
 ## Testing Done
 **Flutter:**
